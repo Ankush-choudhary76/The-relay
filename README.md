@@ -5,6 +5,7 @@ Strictly grounded question answering over three target arXiv research papers wit
 **Stack:** Python 3.11, FastAPI, Streamlit, BM25, Groq API, asyncio, Typer, Rich  
 **Default Model:** `openai/gpt-oss-20b` (Groq free tier)  
 **Target Research Papers:**
+
 1. *Attention Is All You Need* (`arXiv:1706.03762v7`, 15 pages)
 2. *Moshi: a speech-text foundation model for real-time dialogue* (`arXiv:2410.00037v1`, 66 pages)
 3. *Dynamic Chunking for End-to-End Hierarchical Sequence Modeling* (`arXiv:2507.07955v2`, 39 pages)
